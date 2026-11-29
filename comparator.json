@@ -13,12 +13,9 @@
     "LeanPool.K5MinorFreeChoosability.numComponents",
     "LeanPool.K5MinorFreeChoosability.eulerDefect",
     "LeanPool.K5MinorFreeChoosability.dartSymm",
-    "LeanPool.K5MinorFreeChoosability.IsRotationSystem",
-    "LeanPool.K5MinorFreeChoosability.PlaneMap",
     "LeanPool.K5MinorFreeChoosability.IsPlanar",
     "CrossingLemma.walkList",
-    "CrossingLemma.planarization",
-    "CrossingLemma.GoodDrawing"
+    "CrossingLemma.planarization"
   ],
   "permitted_axioms": [
     "propext",
