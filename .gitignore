@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+.env
+.env.*
+build.log
+cc.sh
+checks/

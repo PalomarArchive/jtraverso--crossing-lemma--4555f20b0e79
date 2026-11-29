@@ -1,0 +1,29 @@
+{
+  "challenge_module": "CrossingLemmaChallenge",
+  "solution_module": "CrossingLemmaSolution",
+  "theorem_names": [
+    "CrossingLemma.card_edgeFinset_le",
+    "CrossingLemma.crossing_lemma",
+    "CrossingLemma.isPlanar_iff_nonempty_goodDrawing"
+  ],
+  "definition_names": [
+    "LeanPool.K5MinorFreeChoosability.numClasses",
+    "LeanPool.K5MinorFreeChoosability.cycleCount",
+    "LeanPool.K5MinorFreeChoosability.compSetoid",
+    "LeanPool.K5MinorFreeChoosability.numComponents",
+    "LeanPool.K5MinorFreeChoosability.eulerDefect",
+    "LeanPool.K5MinorFreeChoosability.dartSymm",
+    "LeanPool.K5MinorFreeChoosability.IsRotationSystem",
+    "LeanPool.K5MinorFreeChoosability.PlaneMap",
+    "LeanPool.K5MinorFreeChoosability.IsPlanar",
+    "CrossingLemma.walkList",
+    "CrossingLemma.planarization",
+    "CrossingLemma.GoodDrawing"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
